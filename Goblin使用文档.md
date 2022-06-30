@@ -52,3 +52,5 @@ UserServiceTest#testGetUserById-mysql.xml
     <User id="2" name="草草" age="18"/>
 </dataset>
 ```
+---
+## goblin.yml 配置说明
